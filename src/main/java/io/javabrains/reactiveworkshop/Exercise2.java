@@ -14,7 +14,7 @@ public class Exercise2 {
 
         // Print all users in the ReactiveSources.userFlux stream
         // TODO: Write code here
-    	ReactiveSources.userFlux().subscribe(e -> System.out.println(e));
+    	ReactiveSources.userFlux().subscribe(e  -> System.out.println(e));
 
         System.out.println("Press a key to end");
         System.in.read();

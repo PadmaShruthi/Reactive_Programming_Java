@@ -8,7 +8,7 @@ public class Exercise1 {
 
         // Print all numbers in the intNumbersStream stream
         // TODO: Write code here
-    	System.out.println("Print all numbers");
+    	System.out.println("Print all numbers ");
     	StreamSources.intNumbersStream().forEach(n -> System.out.println(n));
 
         // Print numbers from intNumbersStream that are less than 5
